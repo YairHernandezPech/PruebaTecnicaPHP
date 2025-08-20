@@ -1,0 +1,50 @@
+<div id="choferes-content">
+  <h2>Gestión de Choferes</h2>
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <button class="btn btn-success" id="btn-agregar-choferes" data-bs-toggle="modal" data-bs-target="#modalChoferes">
+      <i class="bi bi-person-plus"></i> Agregar Chofer
+    </button>
+  </div>
+  <div class="table-responsive">
+    <table class="table table-striped table-hover">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Teléfono</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="lista-choferes">
+        </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="modal fade" id="modalChoferes" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="form-choferes">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalLabel">Agregar Chofer</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <input type="hidden" id="chofer-id" name="id">
+          <div class="mb-3">
+            <label for="chofer-nombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="chofer-nombre" name="nombre" required>
+          </div>
+          <div class="mb-3">
+            <label for="chofer-telefono" class="form-label">Teléfono</label>
+            <input type="text" class="form-control" id="chofer-telefono" name="telefono" required>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <button type="submit" class="btn btn-primary" id="btn-submit-chofer">Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
